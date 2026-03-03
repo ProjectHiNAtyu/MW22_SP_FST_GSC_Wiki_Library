@@ -1,5 +1,9 @@
 # MW22_SP_FST_GSC_Wiki_Library
 
+# This repository was created for academic research and educational purposes.
+# I do not distribute any software such as Injector that can be used directly in the game.
+# If you wish to use these works, you must create your own software and use it at your own risk.
+
 [ About ]
 
 
@@ -37,9 +41,7 @@ Directory name : C:\Users\??\Documents\MW22_SP_FST_GSC_CUSTOM
 [ Video ]
 
 
-If you’d like to learn more about this GSC Mod Menu, please check out the YouTube video below.
-
-https://youtu.be/lhl8Dju5In8?si=6fNxM0s0E8H7AtKD
+None.
 
 
 ----------
@@ -50,7 +52,6 @@ https://youtu.be/lhl8Dju5In8?si=6fNxM0s0E8H7AtKD
 
 The following items are currently completed:
 
-- dll Injector
 - GSC Injector
 - GSC Dumper
 - GSCBIN Dump Data
@@ -66,24 +67,7 @@ The following items are currently completed:
 
 < Generic >
 
-* This Injector was created for research, development, and educational purposes.
-* This Injector was created for free release purposes.
-* Unless there are significant bugs, I will not make fixes to the Injector.
-* I recommend using it only with the MWII SP Offline build.
-* It is not intended for use with any other games.
-* Any use for unintended purposes is always at your own risk.
-* If OneDrive is enabled, the software may not function properly, so please disable OneDrive if any issues occur.
-
-* After using this Injector, be sure to restart your PC before playing other games.
-* Shutting down or unplugging the power will not initialize the driver, which increases the risk of a BAN.
-* Any BAN measures resulting from the use of this Injector are entirely at your own risk.
-
-* To use this Face Injector on Windows 11, please use <MRON AIO FIXES.bat> distributed by MRON to fix your system.
-
-* The driver for this Face Injector will be detected by the Retail Version of Call of Duty Ricochet.
-* Be sure to use this Injector only with an offline version of MWII SP!
-* If you use it with the Retail Version, the consequences are at your own risk.
-
+* I do not distribute any software that can directly use these works, such as dll injector. Please create your own.
 
 ----------
 
@@ -182,15 +166,6 @@ Please figure it out on your own.
 
 
 [ Promotion ]
-
-Discord : hinatapoko
-
-Twitter 1 (Main) : https://x.com/KonataGIF
-
-Twitter 2 (Sub) : https://x.com/H1NAtyu
-
-YouTube : HiNAtyu Studio ( https://www.youtube.com/@hinatyuproject/featured )
-
 
 I’d be very happy if you could follow, subscribe, like, or comment on my various SNS accounts. 
 
